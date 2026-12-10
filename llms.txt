@@ -1,6 +1,6 @@
 # nirholas: open-source projects
 
-> Index of 360 open-source projects by nirholas that have a live site: developer tools, MCP servers, SDKs, smart contracts and browser tools, each linked to its site and its source on GitHub.
+> Index of 361 open-source projects by nirholas that have a live site: developer tools, MCP servers, SDKs, smart contracts and browser tools, each linked to its site and its source on GitHub.
 
 Built from live GitHub data on 2026-12-10. Every link below returned HTTP 200 at build time.
 
@@ -128,6 +128,7 @@ Built from live GitHub data on 2026-12-10. Every link below returned HTTP 200 at
 - [solana-sniper-mcp](https://nirholas.github.io/solana-sniper-mcp/): Embeddable pump.fun sniper engine for AI agents with a CLI, MCP server and x402 API. Simulates by default. Source: https://github.com/nirholas/solana-sniper-mcp
 - [agent-voice-chat](https://nirholas.github.io/agent-voice-chat/): Self-hosted multi-agent AI voice chat server (Node.js, Express, Socket.IO) with OpenAI Realtime, Claude and Groq, a REST API and an embeddable widget for any website, React or Vue. Source: https://github.com/nirholas/agent-voice-chat
 - [bitrefill-plugin](https://nirholas.github.io/bitrefill-plugin/): Bitrefill plugin for SperaxOS: TypeScript edge API handlers that let an AI agent buy gift cards, eSIMs and phone top-ups with crypto. Four plugin types: default, markdown, standalone storefront and OpenAPI. Source: https://github.com/nirholas/bitrefill-plugin
+- [robinhood-chain-alert-bot](https://nirholas.github.io/robinhood-chain-alert-bot/): Self-hosted alert bot for Robinhood Chain (chain ID 4663): launches, graduations, whale trades, Stock Token premium/discount and rug warnings to Telegram, Discord and X. npm: hood-alerts. Free tier plus x402 USDG premium. Source: https://github.com/nirholas/robinhood-chain-alert-bot
 - [3d-avatar-companion](https://nirholas.github.io/3d-avatar-companion/): Animated 3D avatar mascot that walks and talks over your website, with stroll and platformer playground modes. Source: https://github.com/nirholas/3d-avatar-companion
 - [loom-mcp](https://nirholas.github.io/loom-mcp/): MCP server for the three.ws Loom gallery: browse, fetch and submit community-forged GLB creations. Source: https://github.com/nirholas/loom-mcp
 - [sketchapedia](https://nirholas.github.io/sketchapedia/): Sketchapedia is an experimental TypeScript SDK for Model-as-a-Renderer web UIs: a generative image and video model paints the interface while an invisible DOM overlay keeps input and accessibility real. Source: https://github.com/nirholas/sketchapedia

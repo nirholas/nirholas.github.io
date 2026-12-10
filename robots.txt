@@ -19,6 +19,7 @@ Sitemap: https://nirholas.github.io/AuditKit/sitemap.xml
 Sitemap: https://nirholas.github.io/solana-sniper-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/agent-voice-chat/sitemap.xml
 Sitemap: https://nirholas.github.io/bitrefill-plugin/sitemap.xml
+Sitemap: https://nirholas.github.io/robinhood-chain-alert-bot/sitemap.xml
 Sitemap: https://nirholas.github.io/loom-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/sketchapedia/sitemap.xml
 Sitemap: https://nirholas.github.io/pumpfun-creator-rewards/sitemap.xml
