@@ -37,7 +37,7 @@ llms.txt       generated: the same index as Markdown, split into own-domain site
 projects.json  generated: the same index as JSON; the MCP server reads it (live from the site, bundled as fallback)
 .nojekyll      GitHub Pages serves the branch root as-is, with no Jekyll build
 
-package.json   publishes the MCP server as @nirholas/projects-mcp; runs with npx -y github:nirholas/nirholas.github.io
+package.json   publishes the MCP server as @nirholas/projects-mcp (npx -y @nirholas/projects-mcp)
 mcp/           dependency-free MCP server (stdio)
   protocol.mjs   JSON-RPC/MCP core: version negotiation, tools, resources, templates, prompts, argument checks
   catalog.mjs    loads projects.json and implements search, lookup, stats, docs fetch, site probe
@@ -75,7 +75,7 @@ settings of the repository concerned, not here.
 - `robots.txt` allows every user agent on every path. Keep it that way: a `robots.txt` inside a
   project site is ignored, so this file is the only one that applies to the whole host.
 - Keep `build.mjs` dependency-free.
-- `mcp/` stays dependency-free too, so `npx -y github:nirholas/nirholas.github.io` starts instantly.
+- `mcp/` stays dependency-free too, so `npx -y @nirholas/projects-mcp` starts instantly.
   Every tool is read-only; keep it that way and keep `readOnlyHint` accurate.
 - When you add or rename a tool, update the README tool table, the skill
   (`plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md`) and `mcp/server.test.mjs`.

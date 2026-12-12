@@ -47,7 +47,7 @@ It also exposes `projects.json` and `llms.txt` as resources, one resource per pr
 
 ### Install
 
-Every client runs the same command: `npx -y github:nirholas/nirholas.github.io`.
+Every client runs the same command: `npx -y @nirholas/projects-mcp`.
 
 **Claude Code**, as a plugin (MCP server plus skill):
 
@@ -56,9 +56,9 @@ claude plugin marketplace add nirholas/nirholas.github.io
 claude plugin install nirholas-projects@nirholas-projects
 ```
 
-or the MCP server alone: `claude mcp add nirholas-projects -- npx -y github:nirholas/nirholas.github.io`
+or the MCP server alone: `claude mcp add nirholas-projects -- npx -y @nirholas/projects-mcp`
 
-**Codex**: `codex mcp add nirholas-projects -- npx -y github:nirholas/nirholas.github.io`, or add this repository as a plugin marketplace (`.agents/plugins/marketplace.json`).
+**Codex**: `codex mcp add nirholas-projects -- npx -y @nirholas/projects-mcp`, or add this repository as a plugin marketplace (`.agents/plugins/marketplace.json`).
 
 **Gemini CLI**: `gemini extensions install https://github.com/nirholas/nirholas.github.io`
 
@@ -69,11 +69,13 @@ or the MCP server alone: `claude mcp add nirholas-projects -- npx -y github:nirh
   "mcpServers": {
     "nirholas-projects": {
       "command": "npx",
-      "args": ["-y", "github:nirholas/nirholas.github.io"]
+      "args": ["-y", "@nirholas/projects-mcp"]
     }
   }
 }
 ```
+
+To run the current `main` branch instead of the npm release: `npx -y --allow-git=all github:nirholas/nirholas.github.io` (npm 12 and later refuse git packages unless you opt in), or clone the repository and run `node mcp/server.mjs`.
 
 Optional environment variables: `NIRHOLAS_PROJECTS_OFFLINE=1` uses only the catalog bundled with the package, `NIRHOLAS_PROJECTS_URL` points at another `projects.json`, and `NIRHOLAS_TIMEOUT_MS` sets the request timeout (default 10000).
 

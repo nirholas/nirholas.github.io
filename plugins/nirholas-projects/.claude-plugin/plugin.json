@@ -10,7 +10,7 @@
   "mcpServers": {
     "nirholas-projects": {
       "command": "npx",
-      "args": ["-y", "github:nirholas/nirholas.github.io"]
+      "args": ["-y", "@nirholas/projects-mcp"]
     }
   }
 }

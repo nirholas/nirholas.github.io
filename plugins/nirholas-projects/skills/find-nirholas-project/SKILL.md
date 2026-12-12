@@ -24,7 +24,7 @@ If the `nirholas-projects` tools are available, use them:
 | Is the site up right now | `check_project_site` |
 | Overview of everything | `catalog_stats` |
 
-To install the server in any MCP client: `npx -y github:nirholas/nirholas.github.io` (stdio, Node 20 or newer, no key).
+To install the server in any MCP client: `npx -y @nirholas/projects-mcp` (stdio, Node 20 or newer, no key).
 
 ## Without the MCP server
 

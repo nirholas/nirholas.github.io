@@ -259,7 +259,7 @@ ${hosted.map(llmsLine).join('\n')}
 ## For agents
 
 - [projects.json](${HOST}/projects.json): this index as JSON (name, description, site, repository, stars, language, topics).
-- [MCP server](https://github.com/${OWNER}/${OWNER}.github.io#use-it-from-an-ai-agent): search and look up these projects from Claude, Cursor, Codex, Gemini CLI or any MCP client with \`npx -y github:${OWNER}/${OWNER}.github.io\`.
+- [MCP server](https://github.com/${OWNER}/${OWNER}.github.io#use-it-from-an-ai-agent): search and look up these projects from Claude, Cursor, Codex, Gemini CLI or any MCP client with \`npx -y @nirholas/projects-mcp\`.
 
 ## More
 

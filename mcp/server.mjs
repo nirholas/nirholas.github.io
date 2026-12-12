@@ -3,7 +3,7 @@
 // projects indexed at https://nirholas.github.io/, read their docs, and check
 // whether their sites are up. Read-only, no API key, no dependencies.
 //
-//   npx -y github:nirholas/nirholas.github.io      (any MCP client, stdio)
+//   npx -y @nirholas/projects-mcp                   (any MCP client, stdio)
 //   node mcp/server.mjs                             (from a clone)
 
 import { readFileSync } from 'node:fs';
