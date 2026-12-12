@@ -1,0 +1,43 @@
+{
+  "name": "@nirholas/projects-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the nirholas.github.io project index: search, browse and look up nirholas open-source projects, read their docs and check their sites. Read-only, no API key, no dependencies.",
+  "type": "module",
+  "bin": {
+    "nirholas-projects-mcp": "mcp/server.mjs"
+  },
+  "files": [
+    "mcp/catalog.mjs",
+    "mcp/protocol.mjs",
+    "mcp/server.mjs",
+    "projects.json"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node mcp/server.mjs",
+    "test": "node --test mcp/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "llms-txt",
+    "project-index",
+    "nirholas"
+  ],
+  "author": "nirholas (https://github.com/nirholas)",
+  "homepage": "https://nirholas.github.io/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/nirholas.github.io.git"
+  },
+  "bugs": "https://github.com/nirholas/nirholas.github.io/issues",
+  "mcpName": "io.github.nirholas/nirholas-projects",
+  "publishConfig": {
+    "access": "public"
+  }
+}

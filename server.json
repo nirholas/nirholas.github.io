@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nirholas/nirholas-projects",
+  "title": "nirholas projects",
+  "description": "Search and look up nirholas open-source projects, read their docs and check their live sites.",
+  "websiteUrl": "https://nirholas.github.io/",
+  "repository": {
+    "url": "https://github.com/nirholas/nirholas.github.io",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@nirholas/projects-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "NIRHOLAS_PROJECTS_URL",
+          "description": "Catalog to read. Override only to point at a fork or a local build of projects.json.",
+          "format": "string",
+          "isRequired": false,
+          "default": "https://nirholas.github.io/projects.json"
+        },
+        {
+          "name": "NIRHOLAS_PROJECTS_OFFLINE",
+          "description": "Set to 1 to use only the catalog bundled with the package and make no network call for it.",
+          "format": "string",
+          "isRequired": false,
+          "default": "0"
+        },
+        {
+          "name": "NIRHOLAS_TIMEOUT_MS",
+          "description": "Per-request timeout in milliseconds for the catalog, docs and site checks.",
+          "format": "number",
+          "isRequired": false,
+          "default": "10000"
+        }
+      ]
+    }
+  ]
+}

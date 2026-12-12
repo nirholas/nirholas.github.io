@@ -5,9 +5,10 @@
 //   GITHUB_TOKEN=... node build.mjs   same, with a higher API rate limit
 //
 // Output (committed, served as-is by GitHub Pages): index.html, robots.txt,
-// sitemap.xml, llms.txt. A project site at nirholas.github.io/<repo>/ cannot
-// publish its own robots.txt (crawlers only read the one at the host root), so
-// this repo is where every project sitemap gets announced.
+// sitemap.xml, llms.txt, projects.json (the catalog that mcp/server.mjs reads).
+// A project site at nirholas.github.io/<repo>/ cannot publish its own
+// robots.txt (crawlers only read the one at the host root), so this repo is
+// where every project sitemap gets announced.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -147,6 +148,7 @@ const html = `<!doctype html>
 <meta name="twitter:image" content="https://github.com/${OWNER}.png?size=460">
 <link rel="icon" href="https://github.com/${OWNER}.png?size=64">
 <link rel="alternate" type="text/plain" href="${HOST}/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="${HOST}/projects.json" title="Project catalog (JSON)">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>
 :root{color-scheme:light dark;--bg:#fbfbfa;--fg:#17181a;--muted:#5d6168;--line:#e2e3e6;--card:#fff;--accent:#0b57d0;--focus:#0b57d0}
@@ -200,7 +202,7 @@ ${hosted.map(item).join('\n')}
 </section>
 <p class="empty" id="empty" hidden>No project matches that filter. Clear the box to see all ${sites.length}, or search <a href="https://github.com/${OWNER}?tab=repositories">every repository on GitHub</a>.</p>
 <footer>
-<p>Built from live GitHub data on ${today}. Machine-readable versions: <a href="/llms.txt">llms.txt</a>, <a href="/sitemap.xml">sitemap.xml</a>. Source: <a href="https://github.com/${OWNER}/${OWNER}.github.io">${OWNER}/${OWNER}.github.io</a>. Author: <a href="https://github.com/${OWNER}">github.com/${OWNER}</a>, <a href="https://x.com/nichxbt">x.com/nichxbt</a>.</p>
+<p>Built from live GitHub data on ${today}. Machine-readable versions: <a href="/llms.txt">llms.txt</a>, <a href="/projects.json">projects.json</a>, <a href="/sitemap.xml">sitemap.xml</a>. Agents can query this index through its <a href="https://github.com/${OWNER}/${OWNER}.github.io#use-it-from-an-ai-agent">MCP server</a>. Source: <a href="https://github.com/${OWNER}/${OWNER}.github.io">${OWNER}/${OWNER}.github.io</a>. Author: <a href="https://github.com/${OWNER}">github.com/${OWNER}</a>, <a href="https://x.com/nichxbt">x.com/nichxbt</a>.</p>
 </footer>
 </main>
 <script>
@@ -254,16 +256,43 @@ ${elsewhere.map(llmsLine).join('\n')}
 
 ${hosted.map(llmsLine).join('\n')}
 
+## For agents
+
+- [projects.json](${HOST}/projects.json): this index as JSON (name, description, site, repository, stars, language, topics).
+- [MCP server](https://github.com/${OWNER}/${OWNER}.github.io#use-it-from-an-ai-agent): search and look up these projects from Claude, Cursor, Codex, Gemini CLI or any MCP client with \`npx -y github:${OWNER}/${OWNER}.github.io\`.
+
 ## More
 
 - [All repositories](https://github.com/${OWNER}?tab=repositories): every public repository, including those without a site.
 `;
+
+// Machine-readable catalog for agents. mcp/server.mjs reads this file (live from
+// the site, or the bundled copy) to answer search and lookup calls.
+const projects = {
+	owner: OWNER,
+	generated: today,
+	source: `https://github.com/${OWNER}/${OWNER}.github.io`,
+	publicRepositories: repos.length,
+	projects: sites.map((s) => ({
+		name: s.repo.name,
+		description: plain(s.repo.description),
+		url: s.home,
+		repository: s.repo.html_url,
+		stars: s.repo.stargazers_count,
+		language: s.repo.language || null,
+		topics: s.repo.topics || [],
+		host: s.onHost ? 'github-pages' : 'own-domain',
+		sitemap: s.sitemap,
+		updated: (s.repo.pushed_at || '').slice(0, 10) || null,
+	})),
+};
 
 const out = (name) => new URL(`./${name}`, import.meta.url);
 writeFileSync(out('index.html'), html);
 writeFileSync(out('robots.txt'), robots);
 writeFileSync(out('sitemap.xml'), sitemap);
 writeFileSync(out('llms.txt'), llms);
+writeFileSync(out('projects.json'), `${JSON.stringify(projects, null, '\t')}\n`);
 const dead = probed.filter((x) => !x.live);
 console.log(`${sites.length} live sites (${hosted.length} on ${OWNER}.github.io, ${elsewhere.length} elsewhere), ${hosted.filter((s) => s.sitemap).length} project sitemaps announced`);
 if (dead.length) console.log(`skipped ${dead.length} homepages that did not return 200:\n${dead.map((d) => `  ${d.repo.name}: ${d.home}`).join('\n')}`);

@@ -1,0 +1,14 @@
+{
+  "name": "nirholas-projects",
+  "owner": { "name": "nirholas", "url": "https://github.com/nirholas" },
+  "description": "Plugin for the nirholas.github.io project index.",
+  "plugins": [
+    {
+      "name": "nirholas-projects",
+      "source": "./plugins/nirholas-projects",
+      "description": "Search, browse and look up the open-source projects by nirholas (MCP servers, SDKs, CLIs, smart contracts, web tools), read their docs and check their live sites.",
+      "category": "development",
+      "tags": ["mcp", "search", "project-index", "docs"]
+    }
+  ]
+}

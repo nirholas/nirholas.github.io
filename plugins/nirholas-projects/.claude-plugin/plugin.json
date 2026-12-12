@@ -1,0 +1,16 @@
+{
+  "name": "nirholas-projects",
+  "displayName": "nirholas projects",
+  "version": "1.0.0",
+  "description": "Search, browse and look up the open-source projects by nirholas (MCP servers, SDKs, CLIs, smart contracts, web tools), read their docs and check their live sites.",
+  "author": { "name": "nirholas", "url": "https://github.com/nirholas" },
+  "homepage": "https://nirholas.github.io/",
+  "repository": "https://github.com/nirholas/nirholas.github.io",
+  "keywords": ["mcp","model-context-protocol","project-index","llms-txt","developer-tools","ai-agents","nirholas"],
+  "mcpServers": {
+    "nirholas-projects": {
+      "command": "npx",
+      "args": ["-y", "github:nirholas/nirholas.github.io"]
+    }
+  }
+}

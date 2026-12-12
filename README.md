@@ -14,10 +14,11 @@ A project site published at `nirholas.github.io/<repo>/` cannot ship a working `
 | `robots.txt` | Allows all crawlers and lists the sitemap of every project site on this host. |
 | `sitemap.xml` | The index page plus the landing page of each project site on this host. |
 | `llms.txt` | The same index as plain Markdown for AI answer engines. |
+| `projects.json` | The same index as JSON, read by the MCP server below. |
 
 ## Rebuild
 
-The four files are generated from live GitHub data. Node 20 or newer, no dependencies.
+The five site files are generated from live GitHub data. Node 20 or newer, no dependencies.
 
 ```bash
 node build.mjs
@@ -28,6 +29,80 @@ GITHUB_TOKEN=$(gh auth token) node build.mjs
 The script lists the public, non-fork, non-archived repositories of the account, requests every homepage, and keeps only those that answer HTTP 200. For project sites on this host it also checks for a `sitemap.xml` and announces each one it finds in `robots.txt`. Homepages that did not answer 200 are printed at the end so they can be fixed in the repository settings.
 
 Commit the regenerated files and push to `main`. GitHub Pages serves the branch root directly (no build step, `.nojekyll` is present).
+
+## Use it from an AI agent
+
+The repository ships an MCP server, a skill and plugin manifests, so Claude, ChatGPT/Codex, Cursor, Gemini CLI, VS Code Copilot and any other MCP client can search this index, read a project's docs and check whether its site is up. It is read-only, needs no API key and has no dependencies (Node 20 or newer).
+
+| Tool | What it does |
+| --- | --- |
+| `search_projects` | Find projects by what they do: free text over names, topics, languages and descriptions. |
+| `list_projects` | Browse with filters (host, language, GitHub topic), sorted by stars, name or last update. |
+| `get_project` | One project by repository name, with "did you mean" suggestions. |
+| `get_project_docs` | The project's `llms.txt`, or its README when it has none. |
+| `check_project_site` | Request the live site now: status, final URL, response time. |
+| `catalog_stats` | Counts by host, language and topic, total stars, most-starred projects. |
+
+It also exposes `projects.json` and `llms.txt` as resources, one resource per project (`nirholas-project://<name>`), and two prompts: `find-project-for-task` and `project-briefing`.
+
+### Install
+
+Every client runs the same command: `npx -y github:nirholas/nirholas.github.io`.
+
+**Claude Code**, as a plugin (MCP server plus skill):
+
+```bash
+claude plugin marketplace add nirholas/nirholas.github.io
+claude plugin install nirholas-projects@nirholas-projects
+```
+
+or the MCP server alone: `claude mcp add nirholas-projects -- npx -y github:nirholas/nirholas.github.io`
+
+**Codex**: `codex mcp add nirholas-projects -- npx -y github:nirholas/nirholas.github.io`, or add this repository as a plugin marketplace (`.agents/plugins/marketplace.json`).
+
+**Gemini CLI**: `gemini extensions install https://github.com/nirholas/nirholas.github.io`
+
+**Cursor, Windsurf, Claude Desktop, Cline, Zed and other clients**: add this to the client's MCP config (`mcpServers` key; VS Code uses `servers`):
+
+```json
+{
+  "mcpServers": {
+    "nirholas-projects": {
+      "command": "npx",
+      "args": ["-y", "github:nirholas/nirholas.github.io"]
+    }
+  }
+}
+```
+
+Optional environment variables: `NIRHOLAS_PROJECTS_OFFLINE=1` uses only the catalog bundled with the package, `NIRHOLAS_PROJECTS_URL` points at another `projects.json`, and `NIRHOLAS_TIMEOUT_MS` sets the request timeout (default 10000).
+
+### Without MCP
+
+The skill in [`plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md`](plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md) follows the open Agent Skills format and works in any agent that loads skills, with or without the server. Agents that only browse can read [`projects.json`](https://nirholas.github.io/projects.json) or [`llms.txt`](https://nirholas.github.io/llms.txt) directly.
+
+### Where each platform looks
+
+| File | Read by |
+| --- | --- |
+| `plugins/nirholas-projects/plugin.json`, `mcp.json`, `skills/` | Agent Plugins standard (Codex, Cursor and other compatible clients) |
+| `plugins/nirholas-projects/.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code |
+| `plugins/nirholas-projects/.cursor-plugin/plugin.json`, `.cursor-plugin/marketplace.json` | Cursor |
+| `.agents/plugins/marketplace.json` | Codex |
+| `gemini-extension.json` | Gemini CLI |
+| `server.json` | Official MCP Registry |
+| `smithery.yaml` | Smithery |
+| `.mcp.json`, `.vscode/mcp.json` | Claude Code and VS Code, when working in a clone of this repository |
+| `.agents/skills/`, `.claude/skills/` | Agents working in a clone (links to the plugin's skill) |
+| `AGENTS.md`, `CLAUDE.md` | Coding agents changing this repository |
+
+### Develop
+
+```bash
+npm test                   # end-to-end over stdio against the bundled catalog
+MCP_TEST_LIVE=1 npm test   # also exercise the network tools
+npx @modelcontextprotocol/inspector node mcp/server.mjs
+```
 
 ## FAQ
 

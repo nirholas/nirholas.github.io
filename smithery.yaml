@@ -1,0 +1,16 @@
+# Smithery config for the nirholas-projects MCP server
+# https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      offline:
+        type: boolean
+        default: false
+        description: Use only the catalog bundled with the package; make no network call for it.
+    required: []
+  commandFunction: |
+    (config) => ({ command: "npx", args: ["-y", "github:nirholas/nirholas.github.io"], env: config.offline ? { NIRHOLAS_PROJECTS_OFFLINE: "1" } : {} })
+  exampleConfig:
+    offline: false

@@ -1,0 +1,12 @@
+{
+  "name": "nirholas-projects",
+  "interface": { "displayName": "nirholas projects" },
+  "plugins": [
+    {
+      "name": "nirholas-projects",
+      "source": { "source": "local", "path": "./plugins/nirholas-projects" },
+      "policy": { "installation": "AVAILABLE" },
+      "category": "Developer Tools"
+    }
+  ]
+}

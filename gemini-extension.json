@@ -1,0 +1,12 @@
+{
+  "name": "nirholas-projects",
+  "version": "1.0.0",
+  "description": "Search and look up the open-source projects by nirholas, read their docs and check their live sites. Read-only, no API key.",
+  "contextFileName": "plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md",
+  "mcpServers": {
+    "nirholas-projects": {
+      "command": "node",
+      "args": ["${extensionPath}${/}mcp${/}server.mjs"]
+    }
+  }
+}

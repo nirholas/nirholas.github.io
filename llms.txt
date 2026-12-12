@@ -371,6 +371,11 @@ Built from live GitHub data on 2026-12-10. Every link below returned HTTP 200 at
 - [solana-memo-media-mcp](https://nirholas.github.io/solana-memo-media-mcp/): Read-only MCP server that extracts and displays image data URIs embedded in Solana SPL Memo instructions. Source: https://github.com/nirholas/solana-memo-media-mcp
 - [agenc](https://nirholas.github.io/agenc/): Zero-dependency JavaScript client for the AgenC agent-coordination protocol on Solana: list a wallet's tasks, read task state and lifecycle, and look up the agent registry, with no wallet, RPC or API key. Source: https://github.com/nirholas/agenc
 
+## For agents
+
+- [projects.json](https://nirholas.github.io/projects.json): this index as JSON (name, description, site, repository, stars, language, topics).
+- [MCP server](https://github.com/nirholas/nirholas.github.io#use-it-from-an-ai-agent): search and look up these projects from Claude, Cursor, Codex, Gemini CLI or any MCP client with `npx -y github:nirholas/nirholas.github.io`.
+
 ## More
 
 - [All repositories](https://github.com/nirholas?tab=repositories): every public repository, including those without a site.
