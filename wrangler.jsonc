@@ -13,13 +13,13 @@
 		"PAYTO_SOLANA": "Niw3doNsmcn8PqArxB2R3LT4UGUaNhoWgBqzVPjSjMJ"
 	},
 	// API keys shared by all nirholas agent APIs (only SHA-256 hashes are stored)
-	"kv_namespaces": [{ "binding": "API_KEYS", "id": "d60dd6defec649c687f38e13825d472f" }],
+	"kv_namespaces": [{ "binding": "API_KEYS", "id": "42e4a1354fb74a3e9bd1beb73c1bd120" }],
 	"ratelimits": [
 		{ "name": "FREE_LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
 		{ "name": "TRIAL_LIMITER", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } },
 		{ "name": "KEY_LIMITER", "namespace_id": "1003", "simple": { "limit": 600, "period": 60 } }
 	],
 	"secrets_store_secrets": [
-		{ "binding": "ADMIN_TOKEN", "store_id": "33d7f32faa7b41a49e53b9213791b105", "secret_name": "AGENT_API_ADMIN_TOKEN" }
+		{ "binding": "ADMIN_TOKEN", "store_id": "720dbe09b4d6453a945d472a755c595e", "secret_name": "AGENT_API_ADMIN_TOKEN" }
 	]
 }

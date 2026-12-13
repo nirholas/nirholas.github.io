@@ -6,7 +6,7 @@
 //   npx -y @nirholas/projects-mcp                   (any MCP client, stdio)
 //   node mcp/server.mjs                             (from a clone)
 //
-// Hosted: https://nirholas-github-io.nirholas.workers.dev/mcp
+// Hosted: https://nirholas-github-io.nirholas-api.workers.dev/mcp
 
 import { readFile } from 'node:fs/promises';
 import { serveStdio } from '@nirholas/agent-api-kit/stdio';

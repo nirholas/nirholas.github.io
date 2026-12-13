@@ -11,7 +11,7 @@ import server from './definition.mjs';
 const catalog = JSON.parse(readFileSync(new URL('../projects.json', import.meta.url), 'utf8'));
 setBundledCatalog(async () => catalog);
 const worker = createWorker(server);
-const ORIGIN = 'https://nirholas-github-io.nirholas.workers.dev';
+const ORIGIN = 'https://nirholas-github-io.nirholas-api.workers.dev';
 const env = { PAYTO_BASE: '0x4020000000000000000000000000000000000001', FACILITATOR_URL: 'https://fac.invalid' };
 
 const realFetch = globalThis.fetch;

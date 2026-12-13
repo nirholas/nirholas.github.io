@@ -32,7 +32,7 @@ Commit the regenerated files and push to `main`. GitHub Pages serves the branch 
 
 ## Use it from an AI agent
 
-The repository ships an MCP server, a skill and plugin manifests, so Claude, ChatGPT/Codex, Cursor, Gemini CLI, VS Code Copilot and any other MCP client can search this index, read a project's docs and check whether its site is up. It is read-only and needs no API key. Run it locally with `npx` (Node 20 or newer), or use the hosted copy at `https://nirholas-github-io.nirholas.workers.dev/mcp` with nothing to install.
+The repository ships an MCP server, a skill and plugin manifests, so Claude, ChatGPT/Codex, Cursor, Gemini CLI, VS Code Copilot and any other MCP client can search this index, read a project's docs and check whether its site is up. It is read-only and needs no API key. Run it locally with `npx` (Node 20 or newer), or use the hosted copy at `https://nirholas-github-io.nirholas-api.workers.dev/mcp` with nothing to install.
 
 | Tool | What it does |
 | --- | --- |
@@ -81,11 +81,11 @@ Optional environment variables: `NIRHOLAS_PROJECTS_OFFLINE=1` uses only the cata
 
 ### Hosted MCP server and REST API
 
-The same tools run on Cloudflare at **https://nirholas-github-io.nirholas.workers.dev**:
+The same tools run on Cloudflare at **https://nirholas-github-io.nirholas-api.workers.dev**:
 
-- MCP over Streamable HTTP: `https://nirholas-github-io.nirholas.workers.dev/mcp`. In a client config use `{"type": "http", "url": "https://nirholas-github-io.nirholas.workers.dev/mcp"}`, or `claude mcp add --transport http nirholas-projects https://nirholas-github-io.nirholas.workers.dev/mcp`.
-- REST: `POST /v1/tools/<tool>` with JSON arguments, or `GET` with query parameters, e.g. [`/v1/tools/search_projects?query=solana+vanity`](https://nirholas-github-io.nirholas.workers.dev/v1/tools/search_projects?query=solana+vanity).
-- [OpenAPI 3.1](https://nirholas-github-io.nirholas.workers.dev/openapi.json), [llms.txt](https://nirholas-github-io.nirholas.workers.dev/llms.txt), [MCP server card](https://nirholas-github-io.nirholas.workers.dev/.well-known/mcp/server-card.json), [x402 discovery](https://nirholas-github-io.nirholas.workers.dev/.well-known/x402).
+- MCP over Streamable HTTP: `https://nirholas-github-io.nirholas-api.workers.dev/mcp`. In a client config use `{"type": "http", "url": "https://nirholas-github-io.nirholas-api.workers.dev/mcp"}`, or `claude mcp add --transport http nirholas-projects https://nirholas-github-io.nirholas-api.workers.dev/mcp`.
+- REST: `POST /v1/tools/<tool>` with JSON arguments, or `GET` with query parameters, e.g. [`/v1/tools/search_projects?query=solana+vanity`](https://nirholas-github-io.nirholas-api.workers.dev/v1/tools/search_projects?query=solana+vanity).
+- [OpenAPI 3.1](https://nirholas-github-io.nirholas-api.workers.dev/openapi.json), [llms.txt](https://nirholas-github-io.nirholas-api.workers.dev/llms.txt), [MCP server card](https://nirholas-github-io.nirholas-api.workers.dev/.well-known/mcp/server-card.json), [x402 discovery](https://nirholas-github-io.nirholas-api.workers.dev/.well-known/x402).
 
 Access:
 
