@@ -32,7 +32,7 @@ Commit the regenerated files and push to `main`. GitHub Pages serves the branch 
 
 ## Use it from an AI agent
 
-The repository ships an MCP server, a skill and plugin manifests, so Claude, ChatGPT/Codex, Cursor, Gemini CLI, VS Code Copilot and any other MCP client can search this index, read a project's docs and check whether its site is up. It is read-only, needs no API key and has no dependencies (Node 20 or newer).
+The repository ships an MCP server, a skill and plugin manifests, so Claude, ChatGPT/Codex, Cursor, Gemini CLI, VS Code Copilot and any other MCP client can search this index, read a project's docs and check whether its site is up. It is read-only and needs no API key. Run it locally with `npx` (Node 20 or newer), or use the hosted copy at `https://nirholas-github-io.nirholas.workers.dev/mcp` with nothing to install.
 
 | Tool | What it does |
 | --- | --- |
@@ -79,6 +79,25 @@ To run the current `main` branch instead of the npm release: `npx -y --allow-git
 
 Optional environment variables: `NIRHOLAS_PROJECTS_OFFLINE=1` uses only the catalog bundled with the package, `NIRHOLAS_PROJECTS_URL` points at another `projects.json`, and `NIRHOLAS_TIMEOUT_MS` sets the request timeout (default 10000).
 
+### Hosted MCP server and REST API
+
+The same tools run on Cloudflare at **https://nirholas-github-io.nirholas.workers.dev**:
+
+- MCP over Streamable HTTP: `https://nirholas-github-io.nirholas.workers.dev/mcp`. In a client config use `{"type": "http", "url": "https://nirholas-github-io.nirholas.workers.dev/mcp"}`, or `claude mcp add --transport http nirholas-projects https://nirholas-github-io.nirholas.workers.dev/mcp`.
+- REST: `POST /v1/tools/<tool>` with JSON arguments, or `GET` with query parameters, e.g. [`/v1/tools/search_projects?query=solana+vanity`](https://nirholas-github-io.nirholas.workers.dev/v1/tools/search_projects?query=solana+vanity).
+- [OpenAPI 3.1](https://nirholas-github-io.nirholas.workers.dev/openapi.json), [llms.txt](https://nirholas-github-io.nirholas.workers.dev/llms.txt), [MCP server card](https://nirholas-github-io.nirholas.workers.dev/.well-known/mcp/server-card.json), [x402 discovery](https://nirholas-github-io.nirholas.workers.dev/.well-known/x402).
+
+Access:
+
+| Tools | Without a key | With an API key |
+| --- | --- | --- |
+| `search_projects`, `list_projects`, `get_project`, `catalog_stats` | free, 60 requests a minute per IP | 600 a minute |
+| `get_project_docs`, `check_project_site` (they make outbound requests) | a few free calls a minute per IP, then $0.01 per call in USDC on Base or Solana via [x402](https://x402.org) | 600 a minute |
+
+An unpaid call past the free allowance gets HTTP 402 with the payment terms (x402 v1 in the body, v2 in the `PAYMENT-REQUIRED` header). An x402 client pays and retries with `X-PAYMENT` or `PAYMENT-SIGNATURE`. Over MCP, the terms come back as a tool error whose `structuredContent` is the v2 document, and the payment goes in `params._meta["x402/payment"]`. Payments are settled by the [PayAI facilitator](https://facilitator.payai.network) only after the tool succeeds. For an API key, open an issue. Locally over stdio every tool is free.
+
+The Worker is `worker/index.mjs`, configured in `wrangler.jsonc` and built on [@nirholas/agent-api-kit](https://github.com/nirholas/agent-api-kit). Deploy it with `npx wrangler deploy`.
+
 ### Without MCP
 
 The skill in [`plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md`](plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md) follows the open Agent Skills format and works in any agent that loads skills, with or without the server. Agents that only browse can read [`projects.json`](https://nirholas.github.io/projects.json) or [`llms.txt`](https://nirholas.github.io/llms.txt) directly.
@@ -101,9 +120,11 @@ The skill in [`plugins/nirholas-projects/skills/find-nirholas-project/SKILL.md`]
 ### Develop
 
 ```bash
-npm test                   # end-to-end over stdio against the bundled catalog
+npm install
+npm test                   # stdio end-to-end and the Worker in-process, against the bundled catalog
 MCP_TEST_LIVE=1 npm test   # also exercise the network tools
 npx @modelcontextprotocol/inspector node mcp/server.mjs
+npm run dev                # the Worker locally (wrangler dev)
 ```
 
 ## FAQ

@@ -1,33 +1,38 @@
 {
   "name": "@nirholas/projects-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for the nirholas.github.io project index: search, browse and look up nirholas open-source projects, read their docs and check their sites. Read-only, no API key, no dependencies.",
+  "version": "1.1.0",
+  "description": "MCP server and API for the nirholas.github.io project index: search, browse and look up nirholas open-source projects, read their docs and check their sites. Local over stdio (npx) or hosted with REST, OpenAPI and x402.",
   "type": "module",
   "bin": {
     "nirholas-projects-mcp": "mcp/server.mjs"
   },
   "files": [
     "mcp/catalog.mjs",
-    "mcp/protocol.mjs",
+    "mcp/definition.mjs",
     "mcp/server.mjs",
     "projects.json"
   ],
   "scripts": {
     "build": "node build.mjs",
     "start": "node mcp/server.mjs",
-    "test": "node --test mcp/server.test.mjs"
+    "test": "node --test mcp/*.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.10"
   },
   "keywords": [
+    "ai-agents",
+    "cloudflare-workers",
+    "llms-txt",
     "mcp",
     "mcp-server",
     "model-context-protocol",
-    "ai-agents",
-    "llms-txt",
+    "nirholas",
+    "openapi",
     "project-index",
-    "nirholas"
+    "x402"
   ],
   "author": "nirholas (https://github.com/nirholas)",
   "homepage": "https://nirholas.github.io/",
@@ -39,5 +44,11 @@
   "mcpName": "io.github.nirholas/nirholas-projects",
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@nirholas/agent-api-kit": "^0.1.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }

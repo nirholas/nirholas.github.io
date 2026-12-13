@@ -5,14 +5,20 @@
 // fallback when the network is unavailable, and the only source when
 // NIRHOLAS_PROJECTS_OFFLINE=1.
 
-import { readFile } from 'node:fs/promises';
-
 export const SITE = 'https://nirholas.github.io';
-const BUNDLED = new URL('../projects.json', import.meta.url);
 const CACHE_MS = 10 * 60 * 1000;
 const UA = 'nirholas-projects-mcp (+https://github.com/nirholas/nirholas.github.io)';
 
-const env = process.env;
+// Node passes process.env; on Workers there is no process and the defaults apply.
+const env = globalThis.process?.env ?? {};
+
+// How to read the bundled catalog: fs in Node (mcp/server.mjs), a JSON import on Workers (worker/index.mjs).
+let loadBundled = async () => {
+	throw new Error('no bundled catalog configured');
+};
+export function setBundledCatalog(fn) {
+	loadBundled = fn;
+}
 const catalogUrl = () => env.NIRHOLAS_PROJECTS_URL || `${SITE}/projects.json`;
 const offline = () => env.NIRHOLAS_PROJECTS_OFFLINE === '1';
 const timeoutMs = () => Number(env.NIRHOLAS_TIMEOUT_MS) || 10000;
@@ -48,11 +54,11 @@ export async function loadCatalog({ refresh = false } = {}) {
 			catalog = check(JSON.parse(await fetchText(catalogUrl())), catalogUrl());
 			source = catalogUrl();
 		} catch (e) {
-			process.stderr.write(`[nirholas-projects] live catalog unavailable (${e.message}); using the bundled copy\n`);
+			console.error(`[nirholas-projects] live catalog unavailable (${e.message}); using the bundled copy`);
 		}
 	}
 	if (!catalog) {
-		catalog = check(JSON.parse(await readFile(BUNDLED, 'utf8')), 'bundled projects.json');
+		catalog = check(await loadBundled(), 'bundled projects.json');
 		source = 'bundled projects.json';
 	}
 	cache = { at: Date.now(), catalog, source };

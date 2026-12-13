@@ -38,25 +38,30 @@ projects.json  generated: the same index as JSON; the MCP server reads it (live 
 .nojekyll      GitHub Pages serves the branch root as-is, with no Jekyll build
 
 package.json   publishes the MCP server as @nirholas/projects-mcp (npx -y @nirholas/projects-mcp)
-mcp/           dependency-free MCP server (stdio)
-  protocol.mjs   JSON-RPC/MCP core: version negotiation, tools, resources, templates, prompts, argument checks
-  catalog.mjs    loads projects.json and implements search, lookup, stats, docs fetch, site probe
-  server.mjs     tool, resource and prompt definitions; the package bin
+mcp/           MCP server, on @nirholas/agent-api-kit (MCP core, auth, x402)
+  definition.mjs tool, resource and prompt definitions (runtime-agnostic; prices apply to the hosted API only)
+  catalog.mjs    loads projects.json and implements search, lookup, stats, docs fetch, site probe (no Node APIs)
+  server.mjs     stdio entry point; the package bin
   server.test.mjs end-to-end tests over stdio (npm test; MCP_TEST_LIVE=1 for network tools)
+  worker.test.mjs the Worker's fetch handler in-process: REST, MCP over HTTP, 402 terms, discovery
+worker/index.mjs  Cloudflare Worker: hosted MCP (/mcp), REST (/v1/tools/*), OpenAPI, API keys, x402
+wrangler.jsonc    Worker config: x402 receiving addresses, shared API_KEYS KV, rate limits, admin token
+.github/workflows/rebuild.yml  rebuilds the index daily and commits it when it changed
 plugins/nirholas-projects/   one plugin folder for every platform: plugin.json + mcp.json (Agent Plugins
                standard), .claude-plugin/, .cursor-plugin/, skills/find-nirholas-project/SKILL.md
 .claude-plugin/marketplace.json, .cursor-plugin/marketplace.json, .agents/plugins/marketplace.json
                marketplaces for Claude Code, Cursor and Codex, each pointing at plugins/nirholas-projects
-gemini-extension.json  Gemini CLI extension (runs mcp/server.mjs from the extension folder)
+gemini-extension.json  Gemini CLI extension (runs the npm package with npx)
 server.json, smithery.yaml   MCP Registry and Smithery listings
-.mcp.json, .vscode/mcp.json  run the local server when working in this repo
+.mcp.json, .vscode/mcp.json  run the local server when working in this repo (after npm install)
 .agents/skills/, .claude/skills/   symlinks to the plugin's skill
 ```
 
 ## Commands
 
 ```sh
-npm test            # MCP server, offline against the bundled projects.json
+npm install && npm test   # MCP server and Worker, offline against the bundled projects.json
+npx wrangler deploy       # deploy the hosted API (needs CLOUDFLARE_API_TOKEN)
 node build.mjs
 # higher GitHub API rate limit:
 GITHUB_TOKEN=$(gh auth token) node build.mjs
