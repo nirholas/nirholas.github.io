@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://nirholas.github.io/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://nirholas.github.io/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://nirholas.github.io/crypto-vision/</loc></url>
 <url><loc>https://nirholas.github.io/ethereum-wallet-toolkit/</loc></url>
 <url><loc>https://nirholas.github.io/Binance-US-MCP/</loc></url>
@@ -20,9 +20,9 @@
 <url><loc>https://nirholas.github.io/bitrefill-plugin/</loc></url>
 <url><loc>https://nirholas.github.io/robinhood-chain-alert-bot/</loc></url>
 <url><loc>https://nirholas.github.io/3d-avatar-companion/</loc></url>
+<url><loc>https://nirholas.github.io/3D-AR-Studio/</loc></url>
 <url><loc>https://nirholas.github.io/loom-mcp/</loc></url>
 <url><loc>https://nirholas.github.io/sketchapedia/</loc></url>
-<url><loc>https://nirholas.github.io/3D-AR-Studio/</loc></url>
 <url><loc>https://nirholas.github.io/pumpfun-creator-rewards/</loc></url>
 <url><loc>https://nirholas.github.io/pumpfun-mcp/</loc></url>
 <url><loc>https://nirholas.github.io/pumpfun-rust-client/</loc></url>
@@ -69,6 +69,7 @@
 <url><loc>https://nirholas.github.io/token-naming-mcp/</loc></url>
 <url><loc>https://nirholas.github.io/tweet-price/</loc></url>
 <url><loc>https://nirholas.github.io/vscode-x402/</loc></url>
+<url><loc>https://nirholas.github.io/x402-agent-wallet/</loc></url>
 <url><loc>https://nirholas.github.io/x402-bridge/</loc></url>
 <url><loc>https://nirholas.github.io/x402-fetch/</loc></url>
 <url><loc>https://nirholas.github.io/x402-payments-mcp/</loc></url>
@@ -86,7 +87,6 @@
 <url><loc>https://nirholas.github.io/three-ws-motion/</loc></url>
 <url><loc>https://nirholas.github.io/x402-activities/</loc></url>
 <url><loc>https://nirholas.github.io/x402-agent-sandbox/</loc></url>
-<url><loc>https://nirholas.github.io/x402-agent-wallet/</loc></url>
 <url><loc>https://nirholas.github.io/x402-approval-page/</loc></url>
 <url><loc>https://nirholas.github.io/x402-bookable/</loc></url>
 <url><loc>https://nirholas.github.io/x402-books/</loc></url>
@@ -142,6 +142,9 @@
 <url><loc>https://nirholas.github.io/agent-memory/</loc></url>
 <url><loc>https://nirholas.github.io/agent-vitals/</loc></url>
 <url><loc>https://nirholas.github.io/avatar-stream/</loc></url>
+<url><loc>https://nirholas.github.io/blender-mcp/</loc></url>
+<url><loc>https://nirholas.github.io/blob-postcard/</loc></url>
+<url><loc>https://nirholas.github.io/confession-chain/</loc></url>
 <url><loc>https://nirholas.github.io/create-agent/</loc></url>
 <url><loc>https://nirholas.github.io/glb-diff/</loc></url>
 <url><loc>https://nirholas.github.io/herald-mcp/</loc></url>
@@ -176,8 +179,6 @@
 <url><loc>https://nirholas.github.io/autonomous-mint/</loc></url>
 <url><loc>https://nirholas.github.io/avatar-cli/</loc></url>
 <url><loc>https://nirholas.github.io/avatar-schema/</loc></url>
-<url><loc>https://nirholas.github.io/blender-mcp/</loc></url>
-<url><loc>https://nirholas.github.io/blob-postcard/</loc></url>
 <url><loc>https://nirholas.github.io/bls-payload-lab/</loc></url>
 <url><loc>https://nirholas.github.io/bundle-to-v1/</loc></url>
 <url><loc>https://nirholas.github.io/bytepack-studio/</loc></url>
@@ -188,7 +189,6 @@
 <url><loc>https://nirholas.github.io/coin-remix/</loc></url>
 <url><loc>https://nirholas.github.io/collectible-code/</loc></url>
 <url><loc>https://nirholas.github.io/concierge-mcp/</loc></url>
-<url><loc>https://nirholas.github.io/confession-chain/</loc></url>
 <url><loc>https://nirholas.github.io/config-mask-decoder/</loc></url>
 <url><loc>https://nirholas.github.io/contract-artifact-card/</loc></url>
 <url><loc>https://nirholas.github.io/create2-vanity-txv1/</loc></url>

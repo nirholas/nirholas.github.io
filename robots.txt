@@ -67,6 +67,7 @@ Sitemap: https://nirholas.github.io/threews-avatar-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/token-naming-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/tweet-price/sitemap.xml
 Sitemap: https://nirholas.github.io/vscode-x402/sitemap.xml
+Sitemap: https://nirholas.github.io/x402-agent-wallet/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-bridge/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-fetch/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-payments-mcp/sitemap.xml
@@ -84,7 +85,6 @@ Sitemap: https://nirholas.github.io/robinhood-toolkit/sitemap.xml
 Sitemap: https://nirholas.github.io/three-ws-motion/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-activities/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-agent-sandbox/sitemap.xml
-Sitemap: https://nirholas.github.io/x402-agent-wallet/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-approval-page/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-bookable/sitemap.xml
 Sitemap: https://nirholas.github.io/x402-books/sitemap.xml
@@ -140,6 +140,7 @@ Sitemap: https://nirholas.github.io/agent-glance/sitemap.xml
 Sitemap: https://nirholas.github.io/agent-memory/sitemap.xml
 Sitemap: https://nirholas.github.io/agent-vitals/sitemap.xml
 Sitemap: https://nirholas.github.io/avatar-stream/sitemap.xml
+Sitemap: https://nirholas.github.io/blender-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/create-agent/sitemap.xml
 Sitemap: https://nirholas.github.io/glb-diff/sitemap.xml
 Sitemap: https://nirholas.github.io/herald-mcp/sitemap.xml
@@ -161,7 +162,6 @@ Sitemap: https://nirholas.github.io/agent-runtime/sitemap.xml
 Sitemap: https://nirholas.github.io/assistant-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/avatar-cli/sitemap.xml
 Sitemap: https://nirholas.github.io/avatar-schema/sitemap.xml
-Sitemap: https://nirholas.github.io/blender-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/concierge-mcp/sitemap.xml
 Sitemap: https://nirholas.github.io/glb-tools/sitemap.xml
 Sitemap: https://nirholas.github.io/mcp-policy/sitemap.xml

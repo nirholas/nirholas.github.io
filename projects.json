@@ -1,15 +1,15 @@
 {
 	"owner": "nirholas",
-	"generated": "2026-12-10",
+	"generated": "2026-12-13",
 	"source": "https://github.com/nirholas/nirholas.github.io",
-	"publicRepositories": 435,
+	"publicRepositories": 440,
 	"projects": [
 		{
 			"name": "XActions",
 			"description": "X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.",
 			"url": "https://xactions.app/",
 			"repository": "https://github.com/nirholas/XActions",
-			"stars": 684,
+			"stars": 686,
 			"language": "HTML",
 			"topics": [
 				"ai-agents",
@@ -35,47 +35,14 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "cryptocurrency.cv",
-			"description": "Free crypto news API aggregating 300+ sources with REST, RSS, search, sentiment and an MCP server.",
-			"url": "https://cryptocurrency.cv/",
-			"repository": "https://github.com/nirholas/cryptocurrency.cv",
-			"stars": 341,
-			"language": "TypeScript",
-			"topics": [
-				"ai-agents",
-				"api",
-				"bitcoin",
-				"claude-code-plugin",
-				"crypto",
-				"crypto-news",
-				"cryptocurrency",
-				"defi",
-				"ethereum",
-				"free-api",
-				"market-sentiment",
-				"mcp-server",
-				"model-context-protocol",
-				"news",
-				"news-api",
-				"nextjs",
-				"rest-api",
-				"rss",
-				"sentiment",
-				"typescript"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-13"
 		},
 		{
 			"name": "three.ws",
 			"description": "Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.",
 			"url": "https://three.ws/",
 			"repository": "https://github.com/nirholas/three.ws",
-			"stars": 306,
+			"stars": 308,
 			"language": "JavaScript",
 			"topics": [
 				"3d-avatar",
@@ -101,7 +68,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pump-fun-sdk",
@@ -132,7 +99,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "PAI",
@@ -165,7 +132,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "crypto-vision",
@@ -196,7 +163,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agenti",
@@ -229,7 +196,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "universal-crypto-mcp",
@@ -259,7 +226,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "Binance-MCP",
@@ -289,7 +256,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "UCAI",
@@ -322,7 +289,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-13"
 		},
 		{
 			"name": "defi-agents",
@@ -351,7 +318,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pump-swap-sdk",
@@ -382,7 +349,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "bnbchain-mcp",
@@ -415,72 +382,6 @@
 			"updated": "2026-12-12"
 		},
 		{
-			"name": "extract-llms-docs",
-			"description": "llm.energy: extract llms.txt and install.md documentation from any site into agent-ready markdown, JSON, YAML or ZIP. Next.js web app, REST API and MCP server for Claude, Cursor and other AI agents.",
-			"url": "https://llm.energy/",
-			"repository": "https://github.com/nirholas/extract-llms-docs",
-			"stars": 35,
-			"language": "TypeScript",
-			"topics": [
-				"ai-agents",
-				"claude",
-				"claude-code-plugin",
-				"cursor",
-				"developer-tools",
-				"documentation",
-				"install-md",
-				"llm-tools",
-				"llms",
-				"llms-full-txt",
-				"llms-txt",
-				"markdown",
-				"mcp",
-				"mcp-server",
-				"model-context-protocol",
-				"nextjs",
-				"rag",
-				"rest-api",
-				"typescript",
-				"web-scraping"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "github-to-mcp",
-			"description": "Convert GitHub repositories into MCP servers by extracting tools from OpenAPI specs, READMEs, code and GraphQL.",
-			"url": "https://github-to-mcp.modelcontextprotocol.name/",
-			"repository": "https://github.com/nirholas/github-to-mcp",
-			"stars": 35,
-			"language": "TypeScript",
-			"topics": [
-				"ai-agents",
-				"anthropic",
-				"api-tools",
-				"claude",
-				"claude-code-plugin",
-				"cli",
-				"code-generation",
-				"cursor",
-				"developer-tools",
-				"github",
-				"graphql",
-				"llm-tools",
-				"mcp",
-				"mcp-generator",
-				"mcp-server",
-				"model-context-protocol",
-				"openapi",
-				"openapi-to-mcp",
-				"typescript",
-				"vscode-extension"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
 			"name": "lyra-tool-discovery",
 			"description": "Lyra Tool Discovery is a CLI and TypeScript library that finds crypto, DeFi and web3 MCP servers on GitHub and npm, then uses OpenAI or Claude to generate plugin configs.",
 			"url": "https://lyra-tool-discovery.modelcontextprotocol.name/",
@@ -511,40 +412,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "crypto-data-aggregator",
-			"description": "Crypto market data aggregator with news, DeFi analytics, portfolios, price alerts and sentiment, plus an MCP server.",
-			"url": "https://crypto-data-aggregator.modelcontextprotocol.name/",
-			"repository": "https://github.com/nirholas/crypto-data-aggregator",
-			"stars": 33,
-			"language": "TypeScript",
-			"topics": [
-				"claude-code-plugin",
-				"coingecko",
-				"crypto",
-				"crypto-api",
-				"crypto-dashboard",
-				"crypto-news",
-				"cryptocurrency",
-				"defi",
-				"defillama",
-				"market-data",
-				"mcp-server",
-				"model-context-protocol",
-				"news",
-				"nextjs",
-				"portfolio-tracker",
-				"price-alerts",
-				"rest-api",
-				"sentiment-analysis",
-				"typescript",
-				"x402"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-13"
 		},
 		{
 			"name": "crypto-market-data",
@@ -605,39 +473,6 @@
 				"slack",
 				"telegram",
 				"webhooks"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "kol-quest",
-			"description": "KOL leaderboard and smart money wallet tracker for Solana and BSC, with an MCP server and REST API. Tracks KolScan and GMGN wallets, PnL and trades.",
-			"url": "https://kol.quest/",
-			"repository": "https://github.com/nirholas/kol-quest",
-			"stars": 31,
-			"language": "TypeScript",
-			"topics": [
-				"bsc",
-				"claude-code-plugin",
-				"copy-trading",
-				"crypto",
-				"gmgn",
-				"kol",
-				"kolscan",
-				"leaderboard",
-				"mcp-server",
-				"memecoin",
-				"model-context-protocol",
-				"nextjs",
-				"onchain-analytics",
-				"rest-api",
-				"smart-money",
-				"smart-money-tracker",
-				"solana",
-				"typescript",
-				"wallet-tracker",
-				"x402"
 			],
 			"host": "own-domain",
 			"sitemap": null,
@@ -706,7 +541,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/ethereum-wallet-toolkit/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "lyra-intel",
@@ -733,7 +568,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "smart-contract-playground",
@@ -766,37 +601,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
-		},
-		{
-			"name": "LooK",
-			"description": "LooK is a Node.js CLI and web editor that turns any website URL into a product demo video: Playwright recording, smart zoom and cursor effects, AI-written script and voiceover, FFmpeg export.",
-			"url": "https://look.modelcontextprotocol.name/",
-			"repository": "https://github.com/nirholas/LooK",
-			"stars": 27,
-			"language": "JavaScript",
-			"topics": [
-				"ai-video",
-				"claude-code-plugin",
-				"cli",
-				"demo-video",
-				"ffmpeg",
-				"nodejs",
-				"openai",
-				"playwright",
-				"product-demo",
-				"saas-marketing",
-				"screen-recorder",
-				"screen-recording",
-				"smart-zoom",
-				"text-to-speech",
-				"video-generation",
-				"voiceover",
-				"website-to-video"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "lyra-registry",
@@ -826,7 +631,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "plugin.delivery",
@@ -850,7 +655,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "Binance-US-MCP",
@@ -902,7 +707,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "w3ag",
@@ -933,7 +738,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/w3ag/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-deploy",
@@ -964,7 +769,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "xspace-AI",
@@ -996,7 +801,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/xspace-AI/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pumpfun-claims-bot",
@@ -1023,7 +828,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/pumpfun-claims-bot/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pumpkit",
@@ -1074,7 +879,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "cloud-computing",
@@ -1097,7 +902,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/cloud-computing/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "gitpretty",
@@ -1122,7 +927,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/gitpretty/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "auto-kill-terminal",
@@ -1143,7 +948,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/auto-kill-terminal/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "g1t",
@@ -1166,7 +971,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/g1t/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-launchpad-ui",
@@ -1191,7 +996,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/solana-launchpad-ui/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "atomic",
@@ -1246,7 +1051,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "AuditKit",
@@ -1276,7 +1081,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/AuditKit/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "larp",
@@ -1318,7 +1123,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/solana-sniper-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-voice-chat",
@@ -1351,7 +1156,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-voice-chat/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "CTRL",
@@ -1436,7 +1241,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-alert-bot/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "scroll-zoom-thing",
@@ -1457,7 +1262,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "3d-avatar-companion",
@@ -1520,7 +1325,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/loom-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "sketchapedia",
@@ -1549,7 +1354,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/sketchapedia/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pumpfun-creator-rewards",
@@ -1572,7 +1377,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/pumpfun-creator-rewards/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pumpfun-mcp",
@@ -1593,7 +1398,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/pumpfun-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-sdk",
@@ -1623,7 +1428,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pumpfun-rust-client",
@@ -1680,7 +1485,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-kit/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-mcp",
@@ -1709,7 +1514,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-mcp/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-marketplace-escrow",
@@ -1737,7 +1542,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/solana-marketplace-escrow/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "3d-scene-mcp",
@@ -1758,7 +1563,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "audio-mcp",
@@ -1779,7 +1584,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/audio-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "autopilot-mcp",
@@ -1800,7 +1605,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/autopilot-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "avatar-agent-mcp",
@@ -1821,7 +1626,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/avatar-agent-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "copy-mcp",
@@ -1842,7 +1647,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/copy-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "intel-mcp",
@@ -1863,7 +1668,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/intel-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "readme-3d",
@@ -1884,7 +1689,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/readme-3d/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "3d-agent-mcp",
@@ -1905,7 +1710,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/3d-agent-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "activity-mcp",
@@ -1926,7 +1731,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/activity-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agenc-mcp",
@@ -1947,7 +1752,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agenc-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-payments-sdk",
@@ -1989,7 +1794,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/ai-tutor-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "alerts-mcp",
@@ -2010,7 +1815,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/alerts-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "alibaba-cloud-mcp",
@@ -2031,7 +1836,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/alibaba-cloud-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "billing-mcp",
@@ -2052,7 +1857,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/billing-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "brain-mcp",
@@ -2073,7 +1878,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/brain-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "clash-mcp",
@@ -2094,7 +1899,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/clash-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "crypto-portfolio-mcp",
@@ -2115,7 +1920,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/crypto-portfolio-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "crypto-signals-mcp",
@@ -2136,7 +1941,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/crypto-signals-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "download-x-twitter-videos",
@@ -2166,7 +1971,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "eplus",
@@ -2199,7 +2004,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "flappin-ufo",
@@ -2249,7 +2054,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/ibm-watsonx-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "ibm-x402-mcp",
@@ -2270,7 +2075,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/ibm-x402-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "kol-mcp",
@@ -2291,7 +2096,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/kol-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "nft-marketplace-mcp",
@@ -2312,7 +2117,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/nft-marketplace-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "onchain-agent-wallets",
@@ -2333,7 +2138,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/onchain-agent-wallets/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "provenance-mcp",
@@ -2354,7 +2159,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/provenance-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "push-notifications-mcp",
@@ -2375,7 +2180,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/push-notifications-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-alerts",
@@ -2403,7 +2208,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-alerts/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-cli",
@@ -2431,7 +2236,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-cli/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-erc8056",
@@ -2457,7 +2262,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-erc8056/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-launcher",
@@ -2488,7 +2293,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-launcher/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-mcp",
@@ -2516,7 +2321,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-pay",
@@ -2544,7 +2349,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-pay/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-sdk",
@@ -2572,7 +2377,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-sdk/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-x402",
@@ -2604,7 +2409,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-x402/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-vanity-mcp",
@@ -2625,7 +2430,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/solana-vanity-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-token-mcp",
@@ -2646,7 +2451,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-token-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "threews-avatar-mcp",
@@ -2667,7 +2472,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/threews-avatar-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "token-naming-mcp",
@@ -2687,7 +2492,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/token-naming-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "tweet-price",
@@ -2715,7 +2520,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/tweet-price/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "vscode-x402",
@@ -2736,7 +2541,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/vscode-x402/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-agent-wallet",
@@ -2761,7 +2566,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-agent-wallet/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-bridge",
@@ -2782,7 +2587,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-bridge/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-fetch",
@@ -2803,7 +2608,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-fetch/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-payments-mcp",
@@ -2824,7 +2629,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-payments-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-server",
@@ -2845,7 +2650,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-server/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agora-mcp",
@@ -2866,7 +2671,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agora-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "block-reversal",
@@ -2893,7 +2698,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "chainscope",
@@ -2924,7 +2729,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "commit-reveal-dark",
@@ -2952,7 +2757,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "create2-vanity",
@@ -2982,7 +2787,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "hookforge",
@@ -3014,7 +2819,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "learn-robinhood-chain",
@@ -3044,7 +2849,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/learn-robinhood-chain/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "metaplex-agent-mcp",
@@ -3065,7 +2870,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/metaplex-agent-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pulse",
@@ -3096,7 +2901,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/pulse/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-13"
 		},
 		{
 			"name": "reserve-stable",
@@ -3124,7 +2929,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "retro-rebate",
@@ -3150,7 +2955,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-api",
@@ -3180,7 +2985,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-api/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-connect",
@@ -3211,7 +3016,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-connect/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-examples",
@@ -3239,7 +3044,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-examples/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-js",
@@ -3266,7 +3071,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-js/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-chain-traders",
@@ -3296,7 +3101,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-chain-traders/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "robinhood-toolkit",
@@ -3327,7 +3132,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/robinhood-toolkit/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "stream-dca",
@@ -3354,7 +3159,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "tenure-weighted-fees",
@@ -3380,7 +3185,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-motion",
@@ -3401,7 +3206,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-motion/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-activities",
@@ -3426,7 +3231,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-activities/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-agent-sandbox",
@@ -3455,7 +3260,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-agent-sandbox/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-approval-page",
@@ -3482,7 +3287,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-approval-page/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-bookable",
@@ -3512,7 +3317,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-bookable/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-books",
@@ -3539,7 +3344,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-books/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-browser-bridge",
@@ -3566,7 +3371,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-browser-bridge/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-campsites",
@@ -3596,7 +3401,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-campsites/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-carbon",
@@ -3626,7 +3431,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-carbon/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-classes",
@@ -3657,7 +3462,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-classes/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-concierge",
@@ -3685,7 +3490,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-concierge/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-confirmations",
@@ -3713,7 +3518,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-confirmations/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-disputes",
@@ -3740,7 +3545,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-disputes/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-domains",
@@ -3768,7 +3573,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-domains/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-events",
@@ -3796,7 +3601,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-events/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-flight-search",
@@ -3826,7 +3631,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-flight-search/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-gift-agent",
@@ -3854,7 +3659,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-gift-agent/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-github-bounty",
@@ -3887,7 +3692,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-github-bounty/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-group-pay",
@@ -3916,7 +3721,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-group-pay/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-hotel-search",
@@ -3944,7 +3749,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-hotel-search/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-markets",
@@ -3975,7 +3780,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-markets/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-mcp-commerce",
@@ -4002,7 +3807,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-mcp-commerce/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-movies",
@@ -4031,7 +3836,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-movies/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-negotiator",
@@ -4058,7 +3863,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-negotiator/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-news-wire",
@@ -4086,7 +3891,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-news-wire/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-notify",
@@ -4116,7 +3921,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-notify/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-otp-relay",
@@ -4146,7 +3951,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-otp-relay/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-places",
@@ -4176,7 +3981,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-places/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-podcasts",
@@ -4205,7 +4010,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-podcasts/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-price-watch",
@@ -4233,7 +4038,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-price-watch/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-print-mail",
@@ -4261,7 +4066,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-print-mail/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-queue",
@@ -4287,7 +4092,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-queue/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-rebooker",
@@ -4317,7 +4122,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-rebooker/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-receipts",
@@ -4345,7 +4150,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-receipts/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-recurring",
@@ -4373,7 +4178,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-recurring/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-refund-hold",
@@ -4401,7 +4206,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-refund-hold/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-rentals",
@@ -4430,7 +4235,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-rentals/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-reputation",
@@ -4459,7 +4264,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-reputation/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-research",
@@ -4488,7 +4293,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-research/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-shipping",
@@ -4517,7 +4322,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-shipping/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-shop-scout",
@@ -4546,7 +4351,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-shop-scout/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-skill-md",
@@ -4575,7 +4380,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-skill-md/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-skill-registry",
@@ -4603,7 +4408,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-skill-registry/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-storefront",
@@ -4632,7 +4437,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-storefront/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-transfer-market",
@@ -4659,7 +4464,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-transfer-market/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-transit",
@@ -4689,7 +4494,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-transit/sitemap.xml",
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-weather-guard",
@@ -4717,7 +4522,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-weather-guard/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-budget",
@@ -4742,7 +4547,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agentcore-payments-mcp",
@@ -4763,7 +4568,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agentcore-payments-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "anti-snipe-ramp",
@@ -4788,7 +4593,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "arb-tax-decay",
@@ -4814,7 +4619,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "awesome-3d-agents",
@@ -4863,7 +4668,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "circuit-breaker",
@@ -4887,7 +4692,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "depeg-shield",
@@ -4912,7 +4717,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "drawdown-cap",
@@ -4936,7 +4741,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "dutch-clearing-launch",
@@ -4960,7 +4765,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "epoch-rebalance",
@@ -4991,7 +4796,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "evm-vanity",
@@ -5020,7 +4825,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "expiry-settle",
@@ -5044,7 +4849,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "flow-classifier",
@@ -5067,7 +4872,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "fungible-range",
@@ -5094,7 +4899,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "grid-ladder",
@@ -5121,7 +4926,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "il-insurance",
@@ -5145,7 +4950,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "impact-split",
@@ -5171,7 +4976,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "liquidity-floor",
@@ -5196,7 +5001,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "lmsr",
@@ -5223,7 +5028,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "markout-fee",
@@ -5250,7 +5055,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "oracle-band",
@@ -5276,7 +5081,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-explorer",
@@ -5308,7 +5113,39 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
+		},
+		{
+			"name": "papertrade-liquidations",
+			"description": "Unofficial live liquidation map and closest-to-bust monitor for Papertrade (1000x perps on Hyperliquid HyperEVM): bust-price heatmap for BTC and ETH, cascade stat, JSON API and a read-only MCP server.",
+			"url": "https://papertrade-liquidations.pages.dev/",
+			"repository": "https://github.com/nirholas/papertrade-liquidations",
+			"stars": 7,
+			"language": "TypeScript",
+			"topics": [
+				"ai-agents",
+				"claude-code-plugin",
+				"cloudflare-pages",
+				"defi",
+				"heatmap",
+				"hyperevm",
+				"hyperliquid",
+				"liquidation-heatmap",
+				"liquidation-map",
+				"liquidations",
+				"mcp",
+				"mcp-server",
+				"model-context-protocol",
+				"on-chain-analytics",
+				"papertrade",
+				"perpetuals",
+				"perps",
+				"typescript",
+				"web3"
+			],
+			"host": "own-domain",
+			"sitemap": null,
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "power-perp",
@@ -5337,7 +5174,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "priority-fee-tax",
@@ -5362,7 +5199,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "promptpad",
@@ -5395,7 +5232,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "range-rent",
@@ -5420,7 +5257,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-11"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "ratchet-floor",
@@ -5444,7 +5281,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "rebase-absorb",
@@ -5468,7 +5305,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "reputation-fee",
@@ -5497,7 +5334,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-vanity",
@@ -5527,7 +5364,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "spl404-forge",
@@ -5556,7 +5393,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "step-curve",
@@ -5583,7 +5420,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-portal",
@@ -5604,7 +5441,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-portal/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "tick-harberger",
@@ -5629,7 +5466,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "top-of-block-auction",
@@ -5654,7 +5491,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "trading-calendar",
@@ -5680,7 +5517,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "tty-avatar",
@@ -5701,7 +5538,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/tty-avatar/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "variance-swap",
@@ -5729,7 +5566,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "vested-buy",
@@ -5753,7 +5590,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-account-link",
@@ -5781,7 +5618,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-account-link/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-gate",
@@ -5808,7 +5645,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-grocery",
@@ -5834,7 +5671,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-grocery/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-suite",
@@ -5888,7 +5725,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-tablebook/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "yield-space",
@@ -5919,7 +5756,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-glance",
@@ -5940,7 +5777,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-glance/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-memory",
@@ -5961,7 +5798,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-memory/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-vitals",
@@ -5982,7 +5819,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-vitals/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "avatar-stream",
@@ -6003,7 +5840,84 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/avatar-stream/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
+		},
+		{
+			"name": "blender-mcp",
+			"description": "Headless Blender MCP server: inspect, convert, optimize, render and script 3D files, or generate a model from text.",
+			"url": "https://nirholas.github.io/blender-mcp/",
+			"repository": "https://github.com/nirholas/blender-mcp",
+			"stars": 6,
+			"language": "JavaScript",
+			"topics": [
+				"3d",
+				"ai-agents",
+				"blender",
+				"bpy",
+				"claude-code-plugin",
+				"gltf",
+				"mcp-server",
+				"model-context-protocol"
+			],
+			"host": "github-pages",
+			"sitemap": "https://nirholas.github.io/blender-mcp/sitemap.xml",
+			"updated": "2026-12-12"
+		},
+		{
+			"name": "blob-postcard",
+			"description": "Static browser tool that packs chainId, creator and message lines into a SHA-256 hashed JSON envelope with the text as 0x hex calldata, and measures it against Solana's 4,096-byte v1 limit. It does not model EIP-4844 blobs or estimate fees. Runs locally.",
+			"url": "https://nirholas.github.io/blob-postcard/",
+			"repository": "https://github.com/nirholas/blob-postcard",
+			"stars": 6,
+			"language": "HTML",
+			"topics": [
+				"blockchain",
+				"browser-tool",
+				"calldata",
+				"eip-1193",
+				"evm",
+				"hex-encoding",
+				"html",
+				"javascript",
+				"json",
+				"sha256",
+				"solana",
+				"static-site",
+				"three-ws",
+				"transaction-v1",
+				"wallet-standard",
+				"web-crypto",
+				"web3"
+			],
+			"host": "github-pages",
+			"sitemap": null,
+			"updated": "2026-12-12"
+		},
+		{
+			"name": "confession-chain",
+			"description": "Static browser tool that places pasted text, unchanged, in the claim field of a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte v1 limit. It does no redaction or encryption and publishes nothing, so remove identifying details first. Runs locally.",
+			"url": "https://nirholas.github.io/confession-chain/",
+			"repository": "https://github.com/nirholas/confession-chain",
+			"stars": 6,
+			"language": "HTML",
+			"topics": [
+				"blockchain",
+				"browser-tool",
+				"html",
+				"javascript",
+				"json",
+				"sha256",
+				"solana",
+				"static-site",
+				"three-ws",
+				"transaction-v1",
+				"wallet-standard",
+				"web-crypto",
+				"web3"
+			],
+			"host": "github-pages",
+			"sitemap": null,
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "create-agent",
@@ -6024,33 +5938,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/create-agent/sitemap.xml",
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "first-onchain",
-			"description": "First: open-source Solana studio to inscribe text, JSON, SVG and images as SPL Memo transactions (first/1), publish agent manifests, generate vanity keypairs in-browser and launch Token-2022 coins. Non-custodial, Next.js, devnet by default.",
-			"url": "https://first-onchain-93741856042.us-central1.run.app/",
-			"repository": "https://github.com/nirholas/first-onchain",
-			"stars": 6,
-			"language": "TypeScript",
-			"topics": [
-				"agent-manifest",
-				"nextjs",
-				"non-custodial",
-				"onchain-inscriptions",
-				"solana",
-				"spl-memo",
-				"threejs",
-				"token-2022",
-				"transaction-v1",
-				"typescript",
-				"vanity-address",
-				"wallet-standard",
-				"web3"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "glb-diff",
@@ -6071,7 +5959,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/glb-diff/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "herald-mcp",
@@ -6092,7 +5980,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/herald-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "home-bridge",
@@ -6113,7 +6001,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/home-bridge/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "home-mcp",
@@ -6134,7 +6022,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/home-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "knock-mcp",
@@ -6155,7 +6043,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/knock-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "nirholas",
@@ -6178,7 +6066,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "oracle-model",
@@ -6199,7 +6087,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/oracle-model/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-alerts",
@@ -6231,39 +6119,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "papertrade-liquidations",
-			"description": "Unofficial live liquidation map and closest-to-bust monitor for Papertrade (1000x perps on Hyperliquid HyperEVM): bust-price heatmap for BTC and ETH, cascade stat, JSON API and a read-only MCP server.",
-			"url": "https://papertrade-liquidations.pages.dev/",
-			"repository": "https://github.com/nirholas/papertrade-liquidations",
-			"stars": 6,
-			"language": "TypeScript",
-			"topics": [
-				"ai-agents",
-				"claude-code-plugin",
-				"cloudflare-pages",
-				"defi",
-				"heatmap",
-				"hyperevm",
-				"hyperliquid",
-				"liquidation-heatmap",
-				"liquidation-map",
-				"liquidations",
-				"mcp",
-				"mcp-server",
-				"model-context-protocol",
-				"on-chain-analytics",
-				"papertrade",
-				"perpetuals",
-				"perps",
-				"typescript",
-				"web3"
-			],
-			"host": "own-domain",
-			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-firsts",
@@ -6310,7 +6166,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-knock/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-render",
@@ -6330,7 +6186,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-render/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-see",
@@ -6351,7 +6207,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-see/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-shipfeed",
@@ -6372,7 +6228,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-shipfeed/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-witness",
@@ -6393,7 +6249,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-witness/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "tty-3d",
@@ -6414,7 +6270,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/tty-3d/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "v1-trench-radar",
@@ -6439,7 +6295,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "x402-preflight",
@@ -6460,7 +6316,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/x402-preflight/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "abi-meme-encoder",
@@ -6488,7 +6344,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "account-abstraction-batcher",
@@ -6515,7 +6371,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "account-map-v1",
@@ -6541,7 +6397,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-capability-card",
@@ -6567,7 +6423,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-card-sol",
@@ -6593,7 +6449,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-guard",
@@ -6621,7 +6477,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-guard/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-guards",
@@ -6642,7 +6498,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-guards/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-launch-receipt",
@@ -6668,7 +6524,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-prompt-vault",
@@ -6695,7 +6551,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-registry-lite",
@@ -6722,7 +6578,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "agent-runtime",
@@ -6743,7 +6599,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agent-runtime/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "anti-rug-receipt",
@@ -6769,7 +6625,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "assistant-mcp",
@@ -6790,7 +6646,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/assistant-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "atomic-batch-builder",
@@ -6816,7 +6672,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "atomic-meme",
@@ -6840,7 +6696,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "autonomous-mint",
@@ -6867,7 +6723,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "avatar-cli",
@@ -6888,7 +6744,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/avatar-cli/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "avatar-schema",
@@ -6909,58 +6765,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/avatar-schema/sitemap.xml",
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "blender-mcp",
-			"description": "Headless Blender MCP server: inspect, convert, optimize, render and script 3D files, or generate a model from text.",
-			"url": "https://nirholas.github.io/blender-mcp/",
-			"repository": "https://github.com/nirholas/blender-mcp",
-			"stars": 5,
-			"language": "JavaScript",
-			"topics": [
-				"3d",
-				"ai-agents",
-				"blender",
-				"bpy",
-				"claude-code-plugin",
-				"gltf",
-				"mcp-server",
-				"model-context-protocol"
-			],
-			"host": "github-pages",
-			"sitemap": "https://nirholas.github.io/blender-mcp/sitemap.xml",
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "blob-postcard",
-			"description": "Static browser tool that packs chainId, creator and message lines into a SHA-256 hashed JSON envelope with the text as 0x hex calldata, and measures it against Solana's 4,096-byte v1 limit. It does not model EIP-4844 blobs or estimate fees. Runs locally.",
-			"url": "https://nirholas.github.io/blob-postcard/",
-			"repository": "https://github.com/nirholas/blob-postcard",
-			"stars": 5,
-			"language": "HTML",
-			"topics": [
-				"blockchain",
-				"browser-tool",
-				"calldata",
-				"eip-1193",
-				"evm",
-				"hex-encoding",
-				"html",
-				"javascript",
-				"json",
-				"sha256",
-				"solana",
-				"static-site",
-				"three-ws",
-				"transaction-v1",
-				"wallet-standard",
-				"web-crypto",
-				"web3"
-			],
-			"host": "github-pages",
-			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "bls-payload-lab",
@@ -6987,7 +6792,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "bundle-to-v1",
@@ -7015,7 +6820,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "bytepack-studio",
@@ -7042,7 +6847,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "calldata-canvas",
@@ -7071,7 +6876,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "chain-firsts-index",
@@ -7098,7 +6903,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "chaincanvas",
@@ -7125,7 +6930,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "coin-capsule",
@@ -7151,7 +6956,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "coin-remix",
@@ -7179,7 +6984,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "collectible-code",
@@ -7206,7 +7011,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "concierge-mcp",
@@ -7227,33 +7032,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/concierge-mcp/sitemap.xml",
-			"updated": "2026-12-10"
-		},
-		{
-			"name": "confession-chain",
-			"description": "Static browser tool that places pasted text, unchanged, in the claim field of a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte v1 limit. It does no redaction or encryption and publishes nothing, so remove identifying details first. Runs locally.",
-			"url": "https://nirholas.github.io/confession-chain/",
-			"repository": "https://github.com/nirholas/confession-chain",
-			"stars": 5,
-			"language": "HTML",
-			"topics": [
-				"blockchain",
-				"browser-tool",
-				"html",
-				"javascript",
-				"json",
-				"sha256",
-				"solana",
-				"static-site",
-				"three-ws",
-				"transaction-v1",
-				"wallet-standard",
-				"web-crypto",
-				"web3"
-			],
-			"host": "github-pages",
-			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "config-mask-decoder",
@@ -7280,7 +7059,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "contract-artifact-card",
@@ -7307,7 +7086,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "create2-vanity-txv1",
@@ -7332,7 +7111,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "crosschain-proof-page",
@@ -7357,7 +7136,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "dead-drop-sol",
@@ -7382,7 +7161,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "emoji-permanent",
@@ -7410,7 +7189,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "evm-calldata-golf",
@@ -7437,7 +7216,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "fair-mint-receipt",
@@ -7462,7 +7241,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "fixed-supply-launcher",
@@ -7488,7 +7267,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "fortune-onchain",
@@ -7512,7 +7291,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "glb-tools",
@@ -7533,7 +7312,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/glb-tools/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "glitch-mint",
@@ -7557,7 +7336,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "indexer-v1-canary",
@@ -7582,7 +7361,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "launch-receipt",
@@ -7607,7 +7386,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "launch-replay",
@@ -7631,7 +7410,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "loaded-data-calculator",
@@ -7657,7 +7436,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "love-letter-sol",
@@ -7683,7 +7462,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "mcp-policy",
@@ -7704,7 +7483,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/mcp-policy/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "meme-license",
@@ -7728,7 +7507,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "microgame-tx",
@@ -7752,7 +7531,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "mint-share-image",
@@ -7776,7 +7555,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "multisig-envelope",
@@ -7802,7 +7581,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "onchain-postcard",
@@ -7826,7 +7605,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "onchain-tattoo",
@@ -7851,7 +7630,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "onchain-zine",
@@ -7875,7 +7654,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "paper-exchange",
@@ -7935,7 +7714,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-copytrade",
@@ -7966,7 +7745,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-terminal",
@@ -7999,7 +7778,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-x402",
@@ -8032,7 +7811,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-yield",
@@ -8063,7 +7842,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "perpad",
@@ -8096,7 +7875,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/perpad/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "pfp-byte",
@@ -8119,7 +7898,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "priority-fee-modeler",
@@ -8143,7 +7922,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "proof-of-first",
@@ -8170,7 +7949,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "quic-packet-visualizer",
@@ -8194,7 +7973,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "roast-onchain",
@@ -8218,7 +7997,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "rpc-v1-canary",
@@ -8239,7 +8018,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "sol-evm-bytebridge",
@@ -8263,7 +8042,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "soundbyte-sol",
@@ -8286,7 +8065,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "spatial-mcp",
@@ -8306,7 +8085,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/spatial-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "speraxos-docs",
@@ -8356,7 +8135,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "svg-on-sol",
@@ -8382,7 +8161,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-agent",
@@ -8403,7 +8182,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-agent/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-agents",
@@ -8424,7 +8203,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-agents/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-assets",
@@ -8445,7 +8224,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-assets/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-assistant",
@@ -8466,7 +8245,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-assistant/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-cli",
@@ -8487,7 +8266,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-cli/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-forge",
@@ -8508,7 +8287,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-forge/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-guardian",
@@ -8529,7 +8308,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-guardian/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-intel",
@@ -8550,7 +8329,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-intel/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-irl",
@@ -8571,7 +8350,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-irl/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-mocap",
@@ -8592,7 +8371,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-mocap/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-names",
@@ -8613,7 +8392,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-names/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-pose",
@@ -8634,7 +8413,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-pose/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-react",
@@ -8655,7 +8434,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-react/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-reputation",
@@ -8676,7 +8455,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-reputation/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-retarget",
@@ -8697,7 +8476,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-retarget/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-voice",
@@ -8718,7 +8497,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/three-ws-voice/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "timestamp-flex",
@@ -8745,7 +8524,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "token-lore",
@@ -8773,7 +8552,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "token-story",
@@ -8798,7 +8577,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "transaction-diff",
@@ -8824,7 +8603,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "txv1-golf",
@@ -8849,7 +8628,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "txv1-inspector",
@@ -8874,7 +8653,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "txv1-observatory",
@@ -8898,7 +8677,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "txv1-size-lab",
@@ -8924,7 +8703,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "v1-wallet-check",
@@ -8949,7 +8728,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "viewer-presets",
@@ -8970,7 +8749,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/viewer-presets/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "viral-mint-card",
@@ -8993,7 +8772,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "vscode-3d",
@@ -9014,7 +8793,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/vscode-3d/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "winternitz-lab",
@@ -9040,7 +8819,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "zk-proof-packer",
@@ -9066,7 +8845,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "papertrade-ai",
@@ -9099,7 +8878,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "sign-language",
@@ -9120,7 +8899,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/sign-language/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "skill-license",
@@ -9141,7 +8920,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/skill-license/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "solana-memo-media-mcp",
@@ -9162,7 +8941,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/solana-memo-media-mcp/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "three-ws-3d-skills",
@@ -9226,7 +9005,7 @@
 			],
 			"host": "github-pages",
 			"sitemap": "https://nirholas.github.io/agenc/sitemap.xml",
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
 			"name": "vid2context",
@@ -9259,36 +9038,39 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		},
 		{
-			"name": "post-quantum-ready",
-			"description": "Is your website post-quantum ready? Scan any domain for ML-KEM (X25519MLKEM768), CNSA 2.0, the 2027 P-256 CA distrust and more. Web, CLI, REST API and MCP server.",
-			"url": "https://postquantumready.dev/",
-			"repository": "https://github.com/nirholas/post-quantum-ready",
+			"name": "forklift-simulator",
+			"description": "Forklift Simulator 3D: free, realistic forklift driving game in the browser. Drive an LPG counterbalance forklift, walk the warehouse, change propane tanks, pick pallets, load semi trailers. Three.js + Rapier, MCP server, AI fleet swarms, post-quantum signed operator records.",
+			"url": "https://forklift-simulator.pages.dev/",
+			"repository": "https://github.com/nirholas/forklift-simulator",
 			"stars": 2,
-			"language": "TypeScript",
+			"language": "JavaScript",
 			"topics": [
+				"3d-game",
 				"ai-agents",
-				"certificates",
-				"cli",
-				"cnsa2",
-				"cryptography",
-				"kyber",
-				"mcp",
+				"browser-game",
+				"driving-game",
+				"forklift",
+				"forklift-game",
+				"forklift-simulator",
 				"mcp-server",
-				"ml-kem",
+				"ml-dsa",
+				"model-context-protocol",
+				"multi-agent",
+				"osha",
 				"post-quantum",
-				"pqc",
-				"quantum-safe",
-				"security-scanner",
-				"tls",
-				"tls13",
-				"x509"
+				"rapier",
+				"simulator",
+				"swarm",
+				"threejs",
+				"warehouse-simulator",
+				"webgl"
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-12"
+			"updated": "2026-12-13"
 		},
 		{
 			"name": "forge-satoshi-genesis-signature",
@@ -9354,7 +9136,7 @@
 			"description": "Home Assistant custom integration (HACS) that connects a LAN-only Home Assistant to three.ws, so a 3D AI agent with a voice can see and control your smart home. One outbound connection: no port forwarding, no tunnel, and no Home Assistant token ever leaves the house.",
 			"url": "https://three.ws/docs/home-relay/",
 			"repository": "https://github.com/nirholas/three-ws-home-assistant",
-			"stars": 0,
+			"stars": 1,
 			"language": "Python",
 			"topics": [
 				"3d-avatar",
@@ -9376,7 +9158,7 @@
 			],
 			"host": "own-domain",
 			"sitemap": null,
-			"updated": "2026-12-10"
+			"updated": "2026-12-12"
 		}
 	]
 }
