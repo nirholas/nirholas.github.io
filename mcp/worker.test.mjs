@@ -46,8 +46,11 @@ test('MCP over HTTP lists every tool with prices on the network tools', async ()
 	const r = await post('/mcp', { jsonrpc: '2.0', id: 1, method: 'tools/list' });
 	const { tools } = (await r.json()).result;
 	assert.deepEqual(tools.map((t) => t.name).sort(), ['catalog_stats', 'check_project_site', 'get_project', 'get_project_docs', 'list_projects', 'search_projects']);
-	const priced = tools.filter((t) => t._meta?.['x402/price']).map((t) => t.name).sort();
+	const price = (t) => t._meta?.['x402/price'];
+	const priced = tools.filter((t) => price(t) && !price(t).afterFreeTier).map((t) => t.name).sort();
 	assert.deepEqual(priced, ['check_project_site', 'get_project_docs']);
+	// Every other tool is free, with the $0.01 overage once the free tier is used up.
+	for (const t of tools.filter((x) => !priced.includes(x.name))) assert.deepEqual(price(t), { amount: '$0.01', asset: 'USDC', networks: ['base'], afterFreeTier: true });
 });
 
 test('priced tool without trial limiter quota answers 402 with terms', async () => {

@@ -91,7 +91,7 @@ Access:
 
 | Tools | Without a key | With an API key |
 | --- | --- | --- |
-| `search_projects`, `list_projects`, `get_project`, `catalog_stats` | free, 60 requests a minute per IP | 600 a minute |
+| `search_projects`, `list_projects`, `get_project`, `catalog_stats` | free, 60 requests a minute per IP; past that, $0.01 per call via x402 | 600 a minute |
 | `get_project_docs`, `check_project_site` (they make outbound requests) | a few free calls a minute per IP, then $0.01 per call in USDC on Base or Solana via [x402](https://x402.org) | 600 a minute |
 
 An unpaid call past the free allowance gets HTTP 402 with the payment terms (x402 v1 in the body, v2 in the `PAYMENT-REQUIRED` header). An x402 client pays and retries with `X-PAYMENT` or `PAYMENT-SIGNATURE`. Over MCP, the terms come back as a tool error whose `structuredContent` is the v2 document, and the payment goes in `params._meta["x402/payment"]`. Payments are settled by the [PayAI facilitator](https://facilitator.payai.network) only after the tool succeeds. For an API key, open an issue. Locally over stdio every tool is free.

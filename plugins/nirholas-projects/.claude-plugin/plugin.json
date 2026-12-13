@@ -1,7 +1,7 @@
 {
   "name": "nirholas-projects",
   "displayName": "nirholas projects",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Search, browse and look up the open-source projects by nirholas (MCP servers, SDKs, CLIs, smart contracts, web tools), read their docs and check their live sites.",
   "author": { "name": "nirholas", "url": "https://github.com/nirholas" },
   "homepage": "https://nirholas.github.io/",

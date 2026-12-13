@@ -1,6 +1,6 @@
 {
   "name": "@nirholas/projects-mcp",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "MCP server and API for the nirholas.github.io project index: search, browse and look up nirholas open-source projects, read their docs and check their sites. Local over stdio (npx) or hosted with REST, OpenAPI and x402.",
   "type": "module",
   "bin": {
@@ -46,7 +46,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@nirholas/agent-api-kit": "^0.1.1"
+    "@nirholas/agent-api-kit": "^0.3.0"
   },
   "devDependencies": {
     "wrangler": "^4.173.1"
